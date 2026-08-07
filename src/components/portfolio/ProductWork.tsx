@@ -1,3 +1,4 @@
+import makemytripLogo from "@/assets/makemytrip-logo.png";
 import traveleaseLogo from "@/assets/travelease-logo.png";
 import parkplusLogo from "@/assets/parkplus-logo.png";
 import noiseLogo from "@/assets/noise-logo.png";
@@ -12,6 +13,13 @@ interface Card {
 }
 
 const cards: Card[] = [
+  {
+    tag: "Case Study",
+    title: "MakeMyTrip — Booking Experience & Conversion Optimization",
+    desc: "Product case study analyzing MakeMyTrip's booking funnel and conversion drivers — covering search, filters, pricing transparency, booking flow, and trust signals to reduce drop-offs and increase transactions.",
+    link: "https://drive.google.com/file/d/1H-DDa4v6U_u0ouV7Pyayl0wxkETcs-hp/view?usp=sharing",
+    image: makemytripLogo,
+  },
   {
     tag: "Case Study",
     title: "Noise — Product Case Study",
