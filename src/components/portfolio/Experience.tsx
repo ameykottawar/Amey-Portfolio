@@ -27,7 +27,7 @@ const Experience = () => (
               <h3 className="font-display font-bold text-xl text-foreground">Frido</h3>
               <span className="font-body text-xs text-warm-muted">Pune</span>
             </div>
-            <p className="font-display font-semibold text-sm text-foreground mt-1">Product Management Associate</p>
+            <p className="font-display font-semibold text-sm text-foreground mt-1">Product Manager</p>
             <p className="font-body text-xs text-warm-muted mt-0.5">Dec 2024 – Present</p>
             <p className="font-body text-sm text-warm-muted mt-4 leading-relaxed">
               Driving end-to-end product delivery across Frido's mobility ecommerce platform, working at the intersection of AI, engineering, and growth.
